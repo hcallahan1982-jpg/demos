@@ -1,0 +1,6 @@
+<img
+  src="https://example.com/path/to/image.jpg"
+  alt="Describe the image"
+  loading="lazy"
+  width="1200" height="800"
+/>
